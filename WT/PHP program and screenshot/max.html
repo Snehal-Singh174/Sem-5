@@ -1,0 +1,30 @@
+<html>
+<head>
+    <title>To Find maximum number</title>
+</head>
+<body>
+    <form name="f1">
+        <h2>To Find maximum number amoung 3  numbers.</h2>
+        num1: <input type="textbox" id="t1"><br>
+        num2: <input type="textbox" id="t2"><br>
+        num3: <input type="textbox" id="t3"><br><br>
+        <input type="button" value="Find Maximum" onclick="maximum()">
+    </form>
+    <script>
+        function maximum()
+        {
+            var num1=parseInt(document.getElementById("t1").value);
+            var num2=parseInt(document.getElementById("t2").value);
+            var num3=parseInt(document.getElementById("t3").value);
+
+            if(num1>num2 && num1>num3)
+            alert(num1 + " " +" is maximum number amoung 3.");
+            else if(num2>num1 && num2>num3)
+            alert(num2 + " " + " is maximum number amoung 3.");
+            else
+            alert(num3 + " " + " is maximum number amoung 3.");
+
+        }
+    </script>
+</body>
+</html>

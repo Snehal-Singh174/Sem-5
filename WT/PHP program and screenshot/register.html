@@ -1,0 +1,47 @@
+<html>
+  <head>
+     <title>
+     Registration Form
+      </title>
+  </head>
+ <body bgcolor="pink">
+    <form>
+        <fieldset>
+           <legend>Form</legend>
+           <pre>
+                <b>FIRST NAME</b>       : <input type="text" placeholder="Enter Firstname" required><br>
+                <b>LAST NAME</b>        : <input type="text"  placeholder="Enter Lastname" required><br>
+                <b>FATHER NAME</b>      : <input type="text" placeholder="Enter Fathername"  required><br>
+                <b>MOTHER NAME</b>      : <input type="text" placeholder="Mothername"  required><br>
+                <b>City</b>             :  <select name="City"  required>
+                        <option value="Surat">Surat</option>
+                        <option value="Bardoli">Bardoli</option>
+                        <option value="Varodara">Varodara</option>
+                        <option value="Rajkot">Rajkot</option>
+                      </select></br>
+                <b>DATE OF BIRTH</b>    : <input type="date" required><br>
+                <b>Gender</b>           : Female<input type="radio" name="Gender" required>   Male<input type="radio" name="Gender"><br>
+                <b>Email ID</b>         : <input type="email" required><br>
+                <b>Password</b>         : <input type="password" value="password"  required><br>
+                <b>Confirm Password</b> : <input type="password" value="password"  required><br>
+                <b>Address</b>          : <textarea wrap="text" rows="3" cols="20" ></textarea><br>
+                <b>Mobile No</b>        : <input type="tel" name="Mobile number" pattern="^\d{3}-\d{3}-\d{4}$" maxlength="12" required><br>
+                          <input type="checkbox" style="background-color: darkblue" required><b>I accept Terms and Condition</b><br>
+                          <button onclick="myFunction()" style="background-color:darkcyan;color:darkblue;width:150px;
+                          height:40px;" required>Register</button>          <button onclick="myFunction1()" style="background-color:darkcyan;color:darkblue;width:150px;
+                          height:40px;" required>Reset</button>
+                          
+
+                          <script>
+                          function myFunction() {
+                            alert("Welcome To My World!");
+                          }
+                          function myFunction1() {
+                            alert("Want To Reset!");
+                          }
+                          </script>
+                              
+        </fieldset>
+    </form>
+ </body>
+</html>

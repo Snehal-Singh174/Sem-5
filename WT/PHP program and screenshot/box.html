@@ -1,0 +1,38 @@
+<html>
+<head>
+<script>
+function confirmGetMessage() {
+  var theAnswer = confirm("Want to save the changes");
+  if (theAnswer){
+     alert("Saved Succesfully");
+  }
+ else{
+    alert("Cancelled");
+  }
+}
+function  promptfunction(){
+  var user=document.getElementById("t1").value;
+  var val = prompt("Insert name", "user");
+if (val != null){
+  
+  alert("Hello" + user);
+  
+}
+else {
+
+  alert("Fill up the detail");
+
+}
+            }
+</script>
+</head>
+<body>
+    <p id="sn"></p>
+<form>
+Username:<input type="textbox" id="t1" required>
+Password:<input type="password"  required>
+<input type="button" onclick="confirmGetMessage()" value="Confirm" />
+<input type="button" onclick="promptfunction()" value="Submit" />
+</form>
+</body>
+</html>

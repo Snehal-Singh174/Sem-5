@@ -1,0 +1,37 @@
+<html>
+	<head>
+	<title>p5</title>
+	</head>
+	<body>
+<p>Click the button to demonstrate the prompt box.</p>
+
+<button onclick="myFunction()">Try it</button>
+
+<p id="demo"></p>
+
+			<p>Click the button to display a confirm box.</p>
+			 <button onclick="myF()">Try it</button>
+			 
+			 <p>Click the button to display a alert box.</p>
+             <button onclick="alert('are you sure?')">Try it</button>
+
+			<script>
+			function myF() {
+			var txt;
+			var r = confirm("Press a button!");
+			if (r == true) {
+				txt = "You pressed OK!";
+			} else {
+				txt = "You pressed Cancel!";
+			}
+			document.getElementById("demo").innerHTML = txt;
+			}
+				
+		function myFunction() {
+  			var person = prompt("Please enter your name", " ");
+ 			if (person != null) {document.getElementById("demo").innerHTML =
+    		"Hello " + person + "! How are you today?";}
+  		}
+  		</script>
+	</body>
+</html>

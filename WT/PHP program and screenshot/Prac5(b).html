@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p> array in descending order.</p>
+
+<button onclick="myFunction()">Try it</button>
+
+<p id="demo"></p>
+
+<script>
+function myFunction() {
+  var cars = ["BMW", "AUDI", "TATA", "FORD"];
+  var text = "";
+  var i;
+  for (i = cars.length - 1; i >= 0; i--) {
+    text += cars[i] + "<br>";
+  }
+
+  document.getElementById("demo").innerHTML = text;
+}
+</script>
+
+</body>
+</html>

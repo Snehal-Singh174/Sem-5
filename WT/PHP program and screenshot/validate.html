@@ -1,0 +1,104 @@
+<html>
+    <head>
+        <title>Form Validation</title>
+        <script>
+            function validate()
+            {
+                  var x=document.forms["F1"]["fName"].value;
+                  var y=/^\w$/;
+                  if(x=="")
+                  {
+                       alert("Enter the name");
+                       return false;
+                  }
+                  else if(y.test(x)==false)
+                  {
+                       alert("Enter only alphabets");
+                       return false;
+                  }
+                  else
+                  {
+                       alert("invalid name");
+                       return false;
+                  }
+                  var pas=document.forms["f1"]["pass"].value;
+                  var p=/^[A-za-z0-9._@]$/;
+                  if(pas=="")
+                  {
+                       alert("Enter password");
+                       return false;
+                  }
+                  else if(p.test(pas)==false)
+                  {
+                       alert("password should be alphabets,digits,_ or @");
+                       return false;
+                  }
+                  else if(pas.length>=6)
+                  {
+                       return true;
+                  }
+                  else
+                  {
+                       alert("password should be 6 character or Greater then 6");
+                       return false;
+                  }
+                  var c=document.forms["f1"]["cpass"].value;
+                  if(c!=pas)
+                  {
+                       alert("confirm password & Password should be same");
+                  }
+                  var n=document.forms["f1"]["cn"].value;
+                  if(n.length!=10)
+                  {
+                       alert("contact no should be 10 digits");
+                       return false;
+                  }
+                  var eid=document.forms["f1"]["email"].value;
+                  var e=/^[A-za-z0-9_]*@[a-z]*.[a-z].{2,5}$/;
+                  if(eid=="")
+                  {
+                      alert("Enter email id");
+                      return false;
+                  }
+                  if(e.test(eid)==false)
+                  {
+                      alert("Enter a valid email id");
+                      return false;
+                  }
+                  var aoi=document.forms["f1"].["cb1"].check==true&&["cb2"].check==true&&[]  
+            }
+        </script>
+    </head>
+    <body>
+        <div class="container" style="width: 150px">
+            <form name="f1" method="POST" onsubmit="return validate()" action="a.html">
+                <center><h1>Registraion Form</h1></center>
+                <pre>
+                Name            :<input type="text" name="fname">
+                Password        :<input type="password" name="pass">
+                Confirm Password:<input type="password" name="cpass">
+                Address         :<input type="text area" name="add">
+                city            :<select name="c1">
+                                <option>CHIKHLI</option>H
+                                <option>BILLIMORA</option>
+                                <option>NAVSARI</option>
+                                <option>SURAT</option>
+                                </select> 
+                State           :<select name="s1">
+                                <option>GUJARAT</option>
+                                <option>BIHAR</option>
+                                <option>U.P</option>
+                                </select> 
+                Contact No.     :<input type="text" name="cn">
+                Email-Id        :<input type="text" name="email">
+                Area of interest:<input type="checkbox" name="cb1" value="C">C Languenge<br>
+                                 <input type="checkbox" name="cb2" value="JAVA">JAVA<br>
+                                 <input type="checkbox" name="cb3" value="Python">Python<br>
+                Gender          :<input type="radio" name="gender" value="male"> Male
+                                 <input type="radio" name="gender" value="female"> Female<br> 
+                                 <input type="submit" value="Submit">  <input type="reset" value="Reset"> <br>             
+            </pre>
+            </form>
+        </div>
+    </body>
+</html>
